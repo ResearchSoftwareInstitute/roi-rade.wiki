@@ -1,6 +1,6 @@
-Welcome to the roi-rade wiki!
+***Welcome to the roi-rade wiki!***
 
-*** Here are the Current Work Items (as of 3/1/17) ***
+****Here are the Current Work Items (as of 3/1/17)****
 
 1. Accounts on (RA)DE for each use case lead (Charles or designate, Chris, Brian, Casey, and Jean-Claude) These just need to be created, they do not need to be disseminated yet. With the exception of Chris, Brian, and Charles.
   * Account management – Does this need to be done before issuing the above accounts?
