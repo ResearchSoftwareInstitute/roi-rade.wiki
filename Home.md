@@ -7,10 +7,10 @@
 
 2. Include relevant federated resources in (RA)DE – Let me know what issues this raises
 
-3. Apps library in (RA)DE
+3. Apps library in RADE
   * Finalize NLP
   * Incorporate NCSU workflow – Beginning that today
   * UNCC? – WCL needs to tag up with Jean-Claude
   
-4. Update (RA)DE landing page –  WCL working on that
+4. Update RADE landing page –  WCL working on that
   * Also working on a RENCI Data Observatory page where various DE projects will be listed
