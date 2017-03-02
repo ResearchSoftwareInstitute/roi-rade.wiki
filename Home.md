@@ -5,7 +5,7 @@
 1. Accounts on RADE for each use case lead (Charles or designate, Chris, Brian, Casey, and Jean-Claude) These just need to be created, they do not need to be disseminated yet. With the exception of Chris, Brian, and Charles.
   * Account management – Does this need to be done before issuing the above accounts?
 
-2. Include relevant federated resources in (RA)DE – Let me know what issues this raises
+2. Include relevant federated resources in RADE – Let me know what issues this raises
 
 3. Apps library in RADE
   * Finalize NLP
