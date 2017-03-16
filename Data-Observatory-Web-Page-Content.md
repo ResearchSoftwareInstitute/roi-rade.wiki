@@ -34,7 +34,13 @@ The DSai and RADE projects are part of the [North Carolina Data Science and Anal
 Data Science Initiative](http://ncdasi.uncc.edu), hosted by UNC-Charlotte and funded through a grant from the UNC General Administration Research Opportunities Initiative.
 
 ### Data Translator -- Kira Bradford
-The NIH-funded Data Translator project seeks to develop cyberinfrastructure that enables the integration of different types of environmental data as part of research on environment-health linkages.
+
+​​Official title of the project: Biomedical Data Translator Technical Feasibility Assessment and Architecture Design
+PIs, Senior personnel: PI - Stan Ahalt; Co-PI - Alexander Tropsha
+There is not currently a URL for this project
+The Biomedical Data Translator Technical Feasibility Assessment and Architecture Design ​project will address the significant challenges in translational research by permitting biomedical researchers, and clinical scientists to query, exploit, and contribute to a federated collection of complex and highly disparate data with medical importance. This data federation will enable interrogators to pose questions about human health and disease that could not heretofore have been imagined. We anticipate that these analyses will increase, in ways that are paradigm shifting, our understanding of new treatments and treatment targets, mechanisms of disease and disease transmission, environmental triggers, opportunities for drug repurposing, molecular candidates, and systems biology pathways.
+
+[Project Description](https://projectreporter.nih.gov/project_info_details.cfm?icde=0&aid=9335063#PID)
 
 ### HydroShare and NOAA National Water Model Output
 
