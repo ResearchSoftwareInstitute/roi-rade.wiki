@@ -12,32 +12,26 @@ The projects included in the Data Observatory program address various aspects of
 
 * [DSai](https://dsai.renci.org)
 * [Risk Analytics Discovery Environment (RADE)](https://rade.renci.org)
-Team: W. Christopher Lenhardt (RENCI), Brian Blanton (RENCI) Jean-Claude Thill (UNCC)
+Team: W. Christopher Lenhardt (RENCI), Brian Blanton (RENCI), Charles Schmitt (RENCI), Casey Deitrich (NCSU), Jean-Claude Thill (UNCC)
 
-  * Natural language processing (NLP) for Regional, Micro-level Economic Impacts
+  * Natural language processing (NLP) for Regional, Micro-level Economic Impacts (Charles Schmitt)
 
-     Lead: Charles Schmitt (RENCI)
-    
      Recognize business events relevant to micro economics and risk
 
-  * Predicting future community housing behavior values based on sea level rise scenarios and hazards assessments
-
-     Lead: Casey Dietrich (NCSU)
+  * Predicting future community housing behavior values based on sea level rise scenarios and hazards assessments (Casey Dietrich)
 
      The purpose of this research is to develop a toolbox which can be used by coastal managers and researchers to explore different scenarios of sea level rise and storminess or study areas using an existing coupled coast – town modeling framework. [More info.](https://research.ncsu.edu/dsi/projects/dietrich/)
 
-  * Vector-borne Disease
- 
-      Jean-Claude Thill (UNCC)
-	
+  * Vector-borne Disease (Jean-Claude Thill)
+ 	
 The DSai and RADE projects are part of the [North Carolina Data Science and Analytics Initiative
 Data Science Initiative](http://ncdasi.uncc.edu), hosted by UNC-Charlotte and funded through a grant from the UNC General Administration Research Opportunities Initiative.
 
-### Data Translator -- Kira Bradford
+### Biomedical Data Translator Technical Feasibility Assessment and Architecture Design
 
 ​​Official title of the project: Biomedical Data Translator Technical Feasibility Assessment and Architecture Design
 PIs, Senior personnel: PI - Stan Ahalt; Co-PI - Alexander Tropsha
-There is not currently a URL for this project
+
 The Biomedical Data Translator Technical Feasibility Assessment and Architecture Design ​project will address the significant challenges in translational research by permitting biomedical researchers, and clinical scientists to query, exploit, and contribute to a federated collection of complex and highly disparate data with medical importance. This data federation will enable interrogators to pose questions about human health and disease that could not heretofore have been imagined. We anticipate that these analyses will increase, in ways that are paradigm shifting, our understanding of new treatments and treatment targets, mechanisms of disease and disease transmission, environmental triggers, opportunities for drug repurposing, molecular candidates, and systems biology pathways.
 
 [Project Description](https://projectreporter.nih.gov/project_info_details.cfm?icde=0&aid=9335063#PID)
@@ -48,22 +42,16 @@ Personnel: Ray Idaszak, Michael Stealey, and Hong Yi
 
 To help make the NWM forecasts more accessible to scientists and the public, NWM data is ingested and stored daily on a secure server at RENCI. RENCI mirrors the NWM output in NOAA’s National Operational Model Archive and Distributed System (NOMADS) and shares the data with the broad water science community through HydroShare. Launched in 2012, HydroShare is an open source water science research and discovery environment that allows scientists and the public to access, visualize, and manipulate a broad set of hydrologic data types and models, and connect with data and models published by others.
 
-RENCI News URL
-http://renci.org/news/hydroshare-extends-the-reach-of-breakthrough-national-water-model/
+(RENCI Hydroshare/NWM News Item)[http://renci.org/news/hydroshare-extends-the-reach-of-breakthrough-national-water-model/]
  
-RENCI Tech URL:
-https://www.hydroshare.org/resource/6041109de34f4ab2b8c82b6982d71311/
-
+(RENCI Hydroshare/NWM Technical Information)[https://www.hydroshare.org/resource/6041109de34f4ab2b8c82b6982d71311/]
 
 ### DataNet Federation Consortium - Collaboration Environments for Data Driven Science
 [DataNet Federation Consortium](http://datafed.org)
 
+## Neurobiology -- Kyle S. Burger (UNC School of Public Health)
 
-## Neurobiology
-
-### Brain-I
-
-### Human Connectome Project Analyses 
+### Brain-I -- Human Connectome Project Analyses
 
 Our lab is performing cutting-edge secondary data analyses on the large, highly controlled neuroimaging data set from the Human Connectome Project (HCP). Specifically, we seek to examine the impact of obesity on aspects of connectivity in the brain capitalizing on HCP’s unique and large sample, as well as cutting edge graph theory techniques. RENCI supports storage and high throughput analyses of these data, that would not be feasible locally. 
 
