@@ -49,9 +49,13 @@ To help make the NWM forecasts more accessible to scientists and the public, NWM
 ### DataNet Federation Consortium - Collaboration Environments for Data Driven Science
 [DataNet Federation Consortium](http://datafed.org)
 
-## Neurobiology -- Kyle S. Burger (UNC School of Public Health)
+## Neurobiology -- 
 
-### Brain-I -- Human Connectome Project Analyses
+### Brain-I -- Jason Stein (UNC School of Medicine)
+
+Mouse Brain Visualization
+
+### Human Connectome Project Analyses -- Kyle S. Burger (UNC School of Public Health)
 
 Our lab is performing cutting-edge secondary data analyses on the large, highly controlled neuroimaging data set from the Human Connectome Project (HCP). Specifically, we seek to examine the impact of obesity on aspects of connectivity in the brain capitalizing on HCP’s unique and large sample, as well as cutting edge graph theory techniques. RENCI supports storage and high throughput analyses of these data, that would not be feasible locally. 
 
